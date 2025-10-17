@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 210 10% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 210 10% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 10% 12%;
+    --primary: 7 74% 54%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 18 25% 65%;
+    --secondary-foreground: 210 10% 12%;
+    --tertiary: 270 10% 90%;
+    --tertiary-foreground: 210 10% 12%;
+    --neutral: 0 0% 98%;
+    --neutral-foreground: 210 10% 12%;
+    --success: 142 45% 45%;
+    --warning: 38 85% 50%;
+    --muted: 210 15% 95%;
+    --muted-foreground: 210 10% 35%;
+    --accent: 270 10% 90%;
+    --accent-foreground: 210 10% 12%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 15% 90%;
+    --input: 210 15% 90%;
+    --ring: 7 74% 54%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Lato', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-1 {
+    background: linear-gradient(135deg, hsl(7, 74%, 54%) 0%, hsl(18, 25%, 65%) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
